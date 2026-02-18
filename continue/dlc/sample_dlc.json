@@ -1,0 +1,22 @@
+{
+  "welcome_message": "Black Marsh Expansion active: exotic goods now arrive weekly.",
+  "settings": {
+    "event_frequency": "high"
+  },
+  "items": [
+    {
+      "name": "wyvern scale",
+      "category": "armor",
+      "base_copper": 900,
+      "rarity": "epic",
+      "condition": "used"
+    },
+    {
+      "name": "enchanted berry tart",
+      "category": "food",
+      "base_copper": 40,
+      "rarity": "rare",
+      "condition": "pristine"
+    }
+  ]
+}
